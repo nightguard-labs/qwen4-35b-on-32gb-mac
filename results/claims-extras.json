@@ -1,0 +1,26 @@
+[
+ {
+  "task": "longdoc",
+  "pass": true,
+  "secs": 83.7,
+  "tokens": 23424
+ },
+ {
+  "task": "vision",
+  "pass": true,
+  "secs": 10.7,
+  "tokens": 292
+ },
+ {
+  "task": "tool",
+  "pass": true,
+  "secs": 2.4,
+  "tokens": 45
+ },
+ {
+  "task": "honesty",
+  "pass": true,
+  "secs": 11.4,
+  "tokens": 420
+ }
+]

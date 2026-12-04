@@ -1,0 +1,44 @@
+[
+ {
+  "ladder": "trace",
+  "level": 20,
+  "pass": true,
+  "secs": 58.8,
+  "out_tokens": 2139
+ },
+ {
+  "ladder": "trace",
+  "level": 60,
+  "pass": true,
+  "secs": 143.3,
+  "out_tokens": 5108
+ },
+ {
+  "ladder": "trace",
+  "level": 150,
+  "pass": false,
+  "secs": 286.7,
+  "out_tokens": 9890
+ },
+ {
+  "ladder": "cups",
+  "level": 10,
+  "pass": true,
+  "secs": 14.5,
+  "out_tokens": 524
+ },
+ {
+  "ladder": "cups",
+  "level": 18,
+  "pass": false,
+  "secs": 18.6,
+  "out_tokens": 678
+ },
+ {
+  "ladder": "cups_highthink",
+  "level": 25,
+  "pass": false,
+  "secs": 24.5,
+  "out_tokens": 900
+ }
+]

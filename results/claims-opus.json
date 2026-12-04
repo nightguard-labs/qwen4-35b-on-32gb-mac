@@ -1,0 +1,32 @@
+[
+ {
+  "task": "expr",
+  "pass": true,
+  "secs": 13.0,
+  "tokens": 754
+ },
+ {
+  "task": "regex",
+  "pass": true,
+  "secs": 22.8,
+  "tokens": 1858
+ },
+ {
+  "task": "rain2d",
+  "pass": true,
+  "secs": 7.1,
+  "tokens": 539
+ },
+ {
+  "task": "topo",
+  "pass": true,
+  "secs": 4.8,
+  "tokens": 300
+ },
+ {
+  "task": "window",
+  "pass": true,
+  "secs": 5.4,
+  "tokens": 419
+ }
+]

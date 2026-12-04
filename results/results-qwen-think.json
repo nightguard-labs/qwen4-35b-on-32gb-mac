@@ -1,0 +1,72 @@
+[
+ {
+  "task": "math",
+  "pass": true,
+  "secs": 10.1,
+  "tokens": 47,
+  "tps": 37.5
+ },
+ {
+  "task": "count",
+  "pass": true,
+  "secs": 5.6,
+  "tokens": 198,
+  "tps": 38.0
+ },
+ {
+  "task": "logic",
+  "pass": true,
+  "secs": 3.7,
+  "tokens": 125,
+  "tps": 38.0
+ },
+ {
+  "task": "days",
+  "pass": true,
+  "secs": 0.9,
+  "tokens": 19,
+  "tps": 36.1
+ },
+ {
+  "task": "ldaps",
+  "pass": true,
+  "secs": 1.0,
+  "tokens": 24,
+  "tps": 36.5
+ },
+ {
+  "task": "smish",
+  "pass": true,
+  "secs": 1.7,
+  "tokens": 49,
+  "tps": 37.3
+ },
+ {
+  "task": "format",
+  "pass": true,
+  "secs": 0.9,
+  "tokens": 22,
+  "tps": 36.6
+ },
+ {
+  "task": "intervals",
+  "pass": true,
+  "secs": 4.3,
+  "tokens": 139,
+  "tps": 37.8
+ },
+ {
+  "task": "roman",
+  "pass": true,
+  "secs": 17.7,
+  "tokens": 664,
+  "tps": 38.2
+ },
+ {
+  "task": "bugfix",
+  "pass": true,
+  "secs": 4.9,
+  "tokens": 155,
+  "tps": 38.2
+ }
+]

@@ -1,0 +1,6 @@
+__pycache__/
+*.log
+limits*.json
+results-*.json
+claims-*.json
+!results/*

@@ -1,0 +1,106 @@
+[
+ {
+  "ladder": "cups",
+  "level": 25,
+  "pass": false,
+  "secs": 40.9,
+  "prompt_tokens": 260,
+  "out_tokens": 1190
+ },
+ {
+  "ladder": "trace",
+  "level": 20,
+  "pass": true,
+  "secs": 28.2,
+  "prompt_tokens": 348,
+  "out_tokens": 1016
+ },
+ {
+  "ladder": "trace",
+  "level": 60,
+  "pass": true,
+  "secs": 101.4,
+  "prompt_tokens": 908,
+  "out_tokens": 3634
+ },
+ {
+  "ladder": "trace",
+  "level": 150,
+  "pass": true,
+  "secs": 171.0,
+  "prompt_tokens": 2168,
+  "out_tokens": 5942
+ },
+ {
+  "ladder": "trace",
+  "level": 350,
+  "pass": true,
+  "secs": 210.1,
+  "prompt_tokens": 4968,
+  "out_tokens": 6950
+ },
+ {
+  "ladder": "multiply",
+  "level": 4,
+  "pass": true,
+  "secs": 8.4,
+  "prompt_tokens": 46,
+  "out_tokens": 306
+ },
+ {
+  "ladder": "multiply",
+  "level": 8,
+  "pass": true,
+  "secs": 91.1,
+  "prompt_tokens": 54,
+  "out_tokens": 3402
+ },
+ {
+  "ladder": "multiply",
+  "level": 14,
+  "pass": true,
+  "secs": 339.2,
+  "prompt_tokens": 66,
+  "out_tokens": 12221
+ },
+ {
+  "ladder": "multiply",
+  "level": 22,
+  "pass": false,
+  "secs": 446.8,
+  "prompt_tokens": 82,
+  "out_tokens": 16000
+ },
+ {
+  "ladder": "context_k",
+  "level": 16,
+  "pass": true,
+  "secs": 50.2,
+  "prompt_tokens": 16028,
+  "out_tokens": 85
+ },
+ {
+  "ladder": "context_k",
+  "level": 31,
+  "pass": true,
+  "secs": 95.7,
+  "prompt_tokens": 30993,
+  "out_tokens": 85
+ },
+ {
+  "ladder": "context_k",
+  "level": 48,
+  "pass": true,
+  "secs": 154.4,
+  "prompt_tokens": 47911,
+  "out_tokens": 85
+ },
+ {
+  "ladder": "context_k",
+  "level": 62,
+  "pass": true,
+  "secs": 226.1,
+  "prompt_tokens": 61859,
+  "out_tokens": 85
+ }
+]
